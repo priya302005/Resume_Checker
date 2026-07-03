@@ -1,0 +1,2 @@
+total_rows,zscore_outliers,iqr_outliers,isolation_outliers,final_outliers,clean_rows
+1000,1,3,49,4,996
